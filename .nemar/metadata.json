@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Data from: Decoding intended speech with an intracortical brain-computer interface in a person with longstanding anarthria and locked-in syndrome",
+  "description": "Processed intracortical electrophysiology recordings from one BrainGate2 clinical trial participant (T17) with longstanding anarthria and locked-in syndrome, supporting decoding of intended speech with an intracortical brain-computer interface. The dataset contains 139 continuous blocks (about 20.4 hours across 14 sessions) of binned spike-band power at 100 Hz from 256 or 384 Utah-array channels. Data are a BIDS-iEEG BrainVision conversion of the upstream Dryad release, covering closed-loop and open-loop brain-to-text, reading, and diagnostic tasks.",
+  "methods_description": "Utah microelectrode array recordings were high-pass filtered at 250 Hz upstream and binned into spike-band power at 100 Hz. Blocks were converted from Dryad .mat files to BIDS-iEEG BrainVision format with quality-control reports. Tasks were derived from the upstream graph_name field.",
+  "license": "CC0-1.0",
+  "dataset_type": "derivative",
   "authors": {
     "Justin Jude": {
       "orcid": "0000-0002-0175-1856",
@@ -178,6 +183,31 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+    },
+    {
+      "term": "intracortical recording"
+    },
+    {
+      "term": "speech decoding"
+    },
+    {
+      "term": "locked-in syndrome"
+    },
+    {
+      "term": "anarthria"
+    },
+    {
+      "term": "Utah array"
+    },
+    {
+      "term": "iEEG"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5061/dryad.vq83bk481",
@@ -192,7 +222,7 @@
     {
       "identifier": "10.1101/2025.08.12.668516",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001435",
@@ -205,51 +235,22 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Data from: Decoding intended speech with an intracortical brain-computer interface in a person with longstanding anarthria and locked-in syndrome",
-  "license": "CC0-1.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg"
   ],
-  "resource_type_specific": "iEEG Dataset",
   "sizes": [
     "9.85 GB (279 files)"
   ],
   "formats": [
     ".eeg",
+    ".html",
     ".json",
     ".md",
     ".tsv",
     ".vhdr",
     ".vmrk"
-  ],
-  "description": "Intracortical recordings from one BrainGate2 clinical trial participant (T17) with longstanding anarthria and locked-in syndrome, supporting decoding of intended speech with a brain-computer interface. The dataset is a BIDS-iEEG conversion of binned spike-band power at 100 Hz from Utah arrays (256 or 384 channels). It contains 139 continuous block recordings (about 20.4 hours) across 14 sessions, covering closed-loop and open-loop brain-to-text, diagnostic, and reading tasks.",
-  "methods_description": "Neural activity was recorded with intracortical Utah microelectrode arrays (256 or 384 channels) during BrainGate2 sessions. Upstream Dryad processing applied 250 Hz high-pass filtering and binned spike-band power at 100 Hz. The data were converted to BIDS-iEEG BrainVision format as continuous block recordings.",
-  "keywords": [
-    {
-      "term": "brain-computer interface"
-    },
-    {
-      "term": "intracortical recording"
-    },
-    {
-      "term": "speech decoding"
-    },
-    {
-      "term": "Locked-In Syndrome",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000080422"
-    },
-    {
-      "term": "anarthria"
-    },
-    {
-      "term": "spike-band power"
-    },
-    {
-      "term": "iEEG"
-    }
   ],
   "source_hash": "c588d297ea7f95d459461224bddd045ae8f322754c4e440ae15159b52a617cfd"
 }
