@@ -1,0 +1,19 @@
+{
+  "TaskName": "braintotextopenloop",
+  "SamplingFrequency": 100.0,
+  "PowerLineFrequency": 60.0,
+  "SoftwareFilters": {
+    "SpikeBandPower": {
+      "BinSizeMs": 10.0,
+      "Note": "Binned spike-band power from 4x64 or 6x64 intracortical microelectrode arrays as released on Dryad"
+    }
+  },
+  "iEEGReference": "n/a",
+  "RecordingDuration": 653.84,
+  "RecordingType": "continuous",
+  "EEGChannelCount": 0,
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 256,
+  "DBSChannelCount": 0,
+  "MiscChannelCount": 0
+}

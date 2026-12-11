@@ -1,0 +1,49 @@
+{
+  "Name": "Data from: Decoding intended speech with an intracortical brain-computer interface in a person with longstanding anarthria and locked-in syndrome",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "derivative",
+  "License": "CC0-1.0",
+  "Version": "1.0.0",
+  "Authors": [
+    "Justin Jude",
+    "Stephanie Haro",
+    "Hadar Levi-Aharoni",
+    "Hiroaki Hashimoto",
+    "Alexander J. Acosta",
+    "Nicholas S. Card",
+    "Maitreyee Wairagkar",
+    "David M. Brandman",
+    "Sergey D. Stavisky",
+    "Ziv M. Williams",
+    "Sydney S. Cash",
+    "John D. Simeral",
+    "Leigh R. Hochberg",
+    "Daniel B. Rubin"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "Upstream Dryad Preprocessing",
+      "Description": "250 Hz high-pass filtering and binned spike-band power / threshold-crossing extraction"
+    },
+    {
+      "Name": "nemar-digestion-framework",
+      "Description": "BIDS-iEEG BrainVision conversion and NeuralReport QC"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://datadryad.org/dataset/doi:10.5061/dryad.vq83bk481",
+      "DOI": "10.5061/dryad.vq83bk481",
+      "Version": "8"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://datadryad.org/dataset/doi:10.5061/dryad.vq83bk481",
+    "https://doi.org/10.1016/j.celrep.2026.117162",
+    "https://doi.org/10.1101/2025.08.12.668516"
+  ],
+  "HowToAcknowledge": "Please cite the original Dryad data release in SourceDatasets and the primary publication in ReferencesAndLinks.",
+  "EthicsApprovals": [
+    "Permission for this study was granted by the U.S. Food and Drug Administration and the Institutional Review Boards of Massachusetts General Hospital, Brown University, and the VA Providence Healthcare System. Research sessions were conducted with participant T17 who is enrolled in the BrainGate2 clinical trial (ClinicalTrials.gov ID: NCT00912041)."
+  ]
+}
