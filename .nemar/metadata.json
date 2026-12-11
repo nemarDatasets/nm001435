@@ -1,0 +1,255 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Justin Jude": {
+      "orcid": "0000-0002-0175-1856",
+      "affiliations": [
+        {
+          "name": "Massachusetts General Hospital",
+          "identifier": "https://ror.org/002pd6e78",
+          "scheme": "ROR"
+        },
+        {
+          "name": "Harvard Medical School",
+          "identifier": "https://ror.org/03wevmz92",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Stephanie Haro": {
+      "orcid": "0000-0002-4972-2632",
+      "affiliations": [
+        {
+          "name": "Brown University",
+          "identifier": "https://ror.org/05gq02987",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Hadar Levi-Aharoni": {
+      "orcid": "0000-0001-7606-6530",
+      "affiliations": [
+        {
+          "name": "Massachusetts General Hospital",
+          "identifier": "https://ror.org/002pd6e78",
+          "scheme": "ROR"
+        },
+        {
+          "name": "Harvard Medical School",
+          "identifier": "https://ror.org/03wevmz92",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Hiroaki Hashimoto": {
+      "orcid": "0000-0003-4057-4466",
+      "affiliations": [
+        {
+          "name": "Massachusetts General Hospital",
+          "identifier": "https://ror.org/002pd6e78",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Alexander J. Acosta": {
+      "orcid": "0009-0007-0352-8029",
+      "affiliations": [
+        {
+          "name": "Massachusetts General Hospital",
+          "identifier": "https://ror.org/002pd6e78",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Nicholas S. Card": {
+      "orcid": "0000-0002-6858-268X",
+      "affiliations": [
+        {
+          "name": "University of California, Davis",
+          "identifier": "https://ror.org/05rrcem69",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Maitreyee Wairagkar": {
+      "orcid": "0000-0002-9546-2843",
+      "affiliations": [
+        {
+          "name": "University of California, Davis",
+          "identifier": "https://ror.org/05rrcem69",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "David M. Brandman": {
+      "orcid": "0000-0003-3224-7019",
+      "affiliations": [
+        {
+          "name": "University of California, Davis",
+          "identifier": "https://ror.org/05rrcem69",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Sergey D. Stavisky": {
+      "orcid": "0000-0002-5238-0573",
+      "affiliations": [
+        {
+          "name": "University of California, Davis",
+          "identifier": "https://ror.org/05rrcem69",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Ziv M. Williams": {
+      "orcid": "0000-0002-0017-0048",
+      "affiliations": [
+        {
+          "name": "Massachusetts General Hospital",
+          "identifier": "https://ror.org/002pd6e78",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Sydney S. Cash": {
+      "orcid": "0000-0002-4557-6391",
+      "affiliations": [
+        {
+          "name": "Massachusetts General Hospital",
+          "identifier": "https://ror.org/002pd6e78",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "John D. Simeral": {
+      "orcid": "0000-0002-6855-1963",
+      "affiliations": [
+        {
+          "name": "Providence VA Medical Center",
+          "identifier": "https://ror.org/041m0cc93",
+          "scheme": "ROR"
+        },
+        {
+          "name": "Brown University",
+          "identifier": "https://ror.org/05gq02987",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Leigh R. Hochberg": {
+      "orcid": "0000-0003-0261-2273",
+      "affiliations": [
+        {
+          "name": "Providence VA Medical Center",
+          "identifier": "https://ror.org/041m0cc93",
+          "scheme": "ROR"
+        },
+        {
+          "name": "Massachusetts General Hospital",
+          "identifier": "https://ror.org/002pd6e78",
+          "scheme": "ROR"
+        },
+        {
+          "name": "Harvard Medical School",
+          "identifier": "https://ror.org/03wevmz92",
+          "scheme": "ROR"
+        },
+        {
+          "name": "Brown University",
+          "identifier": "https://ror.org/05gq02987",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Daniel B. Rubin": {
+      "orcid": "0000-0001-6982-9587",
+      "affiliations": [
+        {
+          "name": "Massachusetts General Hospital",
+          "identifier": "https://ror.org/002pd6e78",
+          "scheme": "ROR"
+        },
+        {
+          "name": "Harvard Medical School",
+          "identifier": "https://ror.org/03wevmz92",
+          "scheme": "ROR"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5061/dryad.vq83bk481",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1016/j.celrep.2026.117162",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1101/2025.08.12.668516",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001435",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001435",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Data from: Decoding intended speech with an intracortical brain-computer interface in a person with longstanding anarthria and locked-in syndrome",
+  "license": "CC0-1.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "sizes": [
+    "9.85 GB (279 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Intracortical recordings from one BrainGate2 clinical trial participant (T17) with longstanding anarthria and locked-in syndrome, supporting decoding of intended speech with a brain-computer interface. The dataset is a BIDS-iEEG conversion of binned spike-band power at 100 Hz from Utah arrays (256 or 384 channels). It contains 139 continuous block recordings (about 20.4 hours) across 14 sessions, covering closed-loop and open-loop brain-to-text, diagnostic, and reading tasks.",
+  "methods_description": "Neural activity was recorded with intracortical Utah microelectrode arrays (256 or 384 channels) during BrainGate2 sessions. Upstream Dryad processing applied 250 Hz high-pass filtering and binned spike-band power at 100 Hz. The data were converted to BIDS-iEEG BrainVision format as continuous block recordings.",
+  "keywords": [
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "intracortical recording"
+    },
+    {
+      "term": "speech decoding"
+    },
+    {
+      "term": "Locked-In Syndrome",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000080422"
+    },
+    {
+      "term": "anarthria"
+    },
+    {
+      "term": "spike-band power"
+    },
+    {
+      "term": "iEEG"
+    }
+  ],
+  "source_hash": "c588d297ea7f95d459461224bddd045ae8f322754c4e440ae15159b52a617cfd"
+}
