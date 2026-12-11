@@ -1,0 +1,281 @@
+{
+  "qc_passed": true,
+  "generated_at": "2026-12-11T14:04:17+00:00",
+  "dataset_id": "vq83bk481",
+  "dataset_title": "Data from: Decoding intended speech with an intracortical brain-computer interface in a person with longstanding anarthria and locked-in syndrome",
+  "modality": "ieeg",
+  "wrapper_class": "NemarBidsIeeg",
+  "tier": "light",
+  "neuralreport_mode": "route_study+validate_study",
+  "route_note": "",
+  "n_subjects": 1,
+  "n_recordings": 139,
+  "n_recordings_discovered": 139,
+  "recording_hours": 20.386003,
+  "sampling_frequencies_hz": [
+    100.0
+  ],
+  "channel_counts": {
+    "min": 256,
+    "max": 384,
+    "median": 384.0,
+    "unique": [
+      256,
+      384
+    ]
+  },
+  "bad_channel_fraction": 0.0,
+  "corrupt_recordings": 0,
+  "all_nan_recordings": 0,
+  "all_flatline_recordings": 0,
+  "neuralreport_verdict": {
+    "study": "NemarBidsIeeg",
+    "task": null,
+    "tier": "light",
+    "event_type": "",
+    "epoch_window": [
+      -0.1,
+      1.0
+    ],
+    "modality": "fast_ep",
+    "dataset": {
+      "n_events": 139,
+      "event_types": [
+        "Ieeg"
+      ]
+    },
+    "qc": {
+      "n_subjects_excluded": null
+    },
+    "analyses": {},
+    "verdict": "no_signal_check",
+    "verdict_reasons": [],
+    "criteria": {
+      "minimum_subjects": 2,
+      "flag_priority": [
+        "fail",
+        "alignment_suspect",
+        "leakage_suspect",
+        "latency_suspect",
+        "no_signal_check"
+      ],
+      "correlation": {
+        "min_effect": 0.01,
+        "leakage_high": 0.2,
+        "alpha": 0.05,
+        "consistency_min": 0.6
+      },
+      "classification": {
+        "min_effect": 0.02,
+        "leakage_high": 0.98,
+        "alpha": 0.05,
+        "consistency_min": 0.6
+      },
+      "encoding": {
+        "degenerate_corr": 0.98,
+        "degenerate_leakage_frac": 0.5
+      },
+      "correlation_leakage_by_modality": {
+        "emg": 0.4,
+        "fast_ep": 0.4,
+        "spikes": 0.4
+      },
+      "peak_latency_bands": {
+        "emg": [
+          0.0,
+          0.2
+        ],
+        "fast_ep": [
+          0.1,
+          0.4
+        ],
+        "fmri": [
+          3.0,
+          8.0
+        ],
+        "fnirs": [
+          5.0,
+          8.0
+        ],
+        "spikes": [
+          0.05,
+          0.24
+        ]
+      },
+      "metric_families": {
+        "correlation": [
+          "corr",
+          "pearsonr",
+          "spearmanr"
+        ],
+        "balanced_accuracy": [
+          "bac",
+          "balancedaccuracy"
+        ]
+      },
+      "neuro_modalities": [
+        {
+          "match": "fmri",
+          "modality": "fmri"
+        },
+        {
+          "match": "fnirs",
+          "modality": "fnirs"
+        },
+        {
+          "match": "nirs",
+          "modality": "fnirs"
+        },
+        {
+          "match": "spikes",
+          "modality": "spikes"
+        },
+        {
+          "match": "emg",
+          "modality": "emg"
+        },
+        {
+          "match": "eeg",
+          "modality": "fast_ep"
+        },
+        {
+          "match": "meg",
+          "modality": "fast_ep"
+        },
+        {
+          "match": "ieeg",
+          "modality": "fast_ep"
+        }
+      ],
+      "verdict_flags": {
+        "alignment_suspect": [
+          "flat",
+          "not_significant",
+          "inconsistent"
+        ],
+        "fail": [
+          "negative"
+        ],
+        "latency_suspect": [
+          "latency_out_of_band"
+        ],
+        "leakage_suspect": [
+          "leakage_suspect"
+        ],
+        "no_signal_check": [
+          "chance_unknown",
+          "insufficient_support"
+        ]
+      },
+      "severity": {
+        "alignment_suspect": 4,
+        "fail": 5,
+        "latency_suspect": 2,
+        "leakage_suspect": 3,
+        "no_signal_check": 0,
+        "ok": 1
+      }
+    },
+    "thresholds": {
+      "flat_eps": 0.01,
+      "leakage_threshold": 0.2,
+      "peak_latency_bands": {
+        "emg": [
+          0.0,
+          0.2
+        ],
+        "fast_ep": [
+          0.1,
+          0.4
+        ],
+        "fmri": [
+          3.0,
+          8.0
+        ],
+        "fnirs": [
+          5.0,
+          8.0
+        ],
+        "spikes": [
+          0.05,
+          0.24
+        ]
+      }
+    },
+    "index": {
+      "study": "NemarBidsIeeg",
+      "task": "Other",
+      "device": "iEEG",
+      "report": "nemarbidsieeg/nemarbidsieeg_light_20261211T140410Z_validation.html",
+      "snapshot_key": "nemarbidsieeg_light",
+      "figures": {},
+      "primary": null,
+      "primary_kind": null,
+      "spatial": null,
+      "tier": "light",
+      "tier_description": "3 participants, SLURM, fast iteration",
+      "tier_query": "subject_index < 3",
+      "projection": null,
+      "task_name": null
+    },
+    "cache_deps": {
+      "top_level": [
+        "schema_version=3,section=connectivity,type=_RenderSectionStep,study={name=NemarBidsIeeg,query=subject_index--3},validation={sens...283-cb1d9eeb"
+      ],
+      "branches": [],
+      "owned": {},
+      "cache_root": "61bb51e9512fae9a",
+      "complete": true
+    },
+    "generated_at": "2026-12-11T14:04:10+00:00",
+    "invocation_id": "df97f0cb22eb4baebe61b58401434982",
+    "effective_query": "subject_index < 3",
+    "projection": null,
+    "timings": {
+      "schema": 0,
+      "extractors": {},
+      "sections": {
+        "verdict": 0.000223502516746521,
+        "overview": 0.0007603764533996582,
+        "data_volume": 0.00329647958278656,
+        "study_overview": 0.2673003673553467,
+        "sensor3d": 0.00014199316501617432,
+        "events": 0.19707781076431274,
+        "evoked": 5.513429641723633e-06,
+        "decoding": 2.115964889526367e-06,
+        "drop_grid": 1.7583370208740234e-06,
+        "encoding": 1.7583370208740234e-06,
+        "connectivity": 1.4603137969970703e-06,
+        "config": 0.005393654108047485,
+        "runtime": 0.00012916326522827148
+      },
+      "slurm_jobs": {},
+      "slurm_queue": {},
+      "subject_compute": {},
+      "extractor_prepare": {},
+      "cluster": "auto",
+      "mode": "cached",
+      "recorded_at": "2026-12-11T14:04:10+00:00",
+      "context": {
+        "study": "NemarBidsIeeg",
+        "task": null,
+        "tier": "light",
+        "cluster": "auto",
+        "analysis": "aca0b23ef8fc654f420a60fa776eef3d54909f73ee99af30ef9db40ca008236b"
+      },
+      "total_s": 1.9998001456260681,
+      "accounted_s": 1.8831142485141754,
+      "overhead_s": 0.1166858971118927,
+      "phases": {
+        "events loading (Study.run)": 1.2240613847970963,
+        "events url map": 0.11681193113327026,
+        "figures build": 0.0016671866178512573,
+        "verdict": 0.0003650188446044922,
+        "report + figures": 0.5402087271213531
+      },
+      "steps": {}
+    },
+    "single_file_report": "nemarbidsieeg/nemarbidsieeg_light_20261211T140410Z_validation.single.html"
+  },
+  "failures": []
+}
