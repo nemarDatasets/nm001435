@@ -1,0 +1,2 @@
+1.0.0 2026-12-11
+  - Initial BIDS-iEEG derivative conversion of all 139 continuous spike-band-power blocks (20.3860 h) from Dryad doi:10.5061/dryad.vq83bk481 (v8).
