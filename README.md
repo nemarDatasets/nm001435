@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001435-blue)](https://doi.org/10.82901/nemar.nm001435)
+
 # Data from: Decoding intended speech with an intracortical brain-computer interface in a person with longstanding anarthria and locked-in syndrome
 
 ## Overview
