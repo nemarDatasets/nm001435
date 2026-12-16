@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data from: Decoding intended speech with an intracortical brain-computer interface in a person with longstanding anarthria and locked-in syndrome",
-  "description": "Processed intracortical electrophysiology recordings from one BrainGate2 clinical trial participant (T17) with longstanding anarthria and locked-in syndrome, supporting decoding of intended speech with an intracortical brain-computer interface. The dataset contains 139 continuous blocks (about 20.4 hours across 14 sessions) of binned spike-band power at 100 Hz from 256 or 384 Utah-array channels. Data are a BIDS-iEEG BrainVision conversion of the upstream Dryad release, covering closed-loop and open-loop brain-to-text, reading, and diagnostic tasks.",
-  "methods_description": "Utah microelectrode array recordings were high-pass filtered at 250 Hz upstream and binned into spike-band power at 100 Hz. Blocks were converted from Dryad .mat files to BIDS-iEEG BrainVision format with quality-control reports. Tasks were derived from the upstream graph_name field.",
+  "description": "Processed intracortical electrophysiology dataset from one BrainGate2 clinical trial participant (T17) with longstanding anarthria and locked-in syndrome. It contains 139 continuous block recordings (about 20.4 hours across 14 sessions) of binned spike-band power at 100 Hz from Utah arrays, converted to BIDS-iEEG BrainVision format. The recordings were collected during brain-to-text closed-loop and open-loop speech decoding, diagnostic, and reading tasks, and support work on intended-speech brain-computer interfaces.",
+  "methods_description": "Neural activity was recorded with 256 or 384 channels of intracortical Utah arrays. Upstream preprocessing applied 250 Hz high-pass filtering and extracted binned spike-band power and threshold crossings at 100 Hz. Continuous block-level spike-band power was converted to BIDS-iEEG BrainVision files. Tasks included closed-loop and open-loop brain-to-text, diagnostic, and reading tasks.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -193,6 +193,9 @@
       "term": "intracortical recording"
     },
     {
+      "term": "iEEG"
+    },
+    {
       "term": "speech decoding"
     },
     {
@@ -203,9 +206,6 @@
     },
     {
       "term": "Utah array"
-    },
-    {
-      "term": "iEEG"
     }
   ],
   "related_identifiers": [
@@ -222,7 +222,7 @@
     {
       "identifier": "10.1101/2025.08.12.668516",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001435",
@@ -250,7 +250,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "c588d297ea7f95d459461224bddd045ae8f322754c4e440ae15159b52a617cfd"
+  "source_hash": "2b8e0b0b25216bcdf943d79e700b43c627711f5d91c99643a6bd74467b41288a"
 }
